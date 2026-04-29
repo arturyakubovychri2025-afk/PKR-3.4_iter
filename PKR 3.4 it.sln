@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PKR 3.4 it", "PKR 3.4 it\PKR 3.4 it.vcxproj", "{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}.Debug|x64.ActiveCfg = Debug|x64
+		{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}.Debug|x64.Build.0 = Debug|x64
+		{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}.Debug|x86.ActiveCfg = Debug|Win32
+		{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}.Debug|x86.Build.0 = Debug|Win32
+		{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}.Release|x64.ActiveCfg = Release|x64
+		{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}.Release|x64.Build.0 = Release|x64
+		{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}.Release|x86.ActiveCfg = Release|Win32
+		{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2EAE1E55-47E9-4406-909E-CEA08B53A746}
+	EndGlobalSection
+EndGlobal

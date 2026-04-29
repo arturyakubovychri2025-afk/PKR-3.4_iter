@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\PKR 3.4 it\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}|PKR 3.4 it\\PKR 3.4 it.vcxproj|C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\PKR 3.4 it\\PKR 3.4 it\\PKR 3.4 it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}|PKR 3.4 it\\PKR 3.4 it.vcxproj|solutionrelative:PKR 3.4 it\\PKR 3.4 it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}|PKR 3.4 it\\PKR 3.4 it.vcxproj|C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\PKR 3.4 it\\PKR 3.4 it\\Node.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}|PKR 3.4 it\\PKR 3.4 it.vcxproj|solutionrelative:PKR 3.4 it\\Node.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}|PKR 3.4 it\\PKR 3.4 it.vcxproj|C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\PKR 3.4 it\\PKR 3.4 it\\CircularList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}|PKR 3.4 it\\PKR 3.4 it.vcxproj|solutionrelative:PKR 3.4 it\\CircularList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}|PKR 3.4 it\\PKR 3.4 it.vcxproj|C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\PKR 3.4 it\\PKR 3.4 it\\CircularList.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AE4E8DD7-02BF-4209-BE80-D2A4DB049B6D}|PKR 3.4 it\\PKR 3.4 it.vcxproj|solutionrelative:PKR 3.4 it\\CircularList.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PKR 3.4 it.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\PKR 3.4 it\\PKR 3.4 it\\PKR 3.4 it.cpp",
+              "RelativeDocumentMoniker": "PKR 3.4 it\\PKR 3.4 it.cpp",
+              "ToolTip": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\PKR 3.4 it\\PKR 3.4 it\\PKR 3.4 it.cpp*",
+              "RelativeToolTip": "PKR 3.4 it\\PKR 3.4 it.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T11:58:27.429Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Node.h",
+              "DocumentMoniker": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\PKR 3.4 it\\PKR 3.4 it\\Node.h",
+              "RelativeDocumentMoniker": "PKR 3.4 it\\Node.h",
+              "ToolTip": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\PKR 3.4 it\\PKR 3.4 it\\Node.h*",
+              "RelativeToolTip": "PKR 3.4 it\\Node.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T11:59:59.624Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CircularList.h",
+              "DocumentMoniker": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\PKR 3.4 it\\PKR 3.4 it\\CircularList.h",
+              "RelativeDocumentMoniker": "PKR 3.4 it\\CircularList.h",
+              "ToolTip": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\PKR 3.4 it\\PKR 3.4 it\\CircularList.h*",
+              "RelativeToolTip": "PKR 3.4 it\\CircularList.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T12:00:22.305Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CircularList.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\PKR 3.4 it\\PKR 3.4 it\\CircularList.cpp",
+              "RelativeDocumentMoniker": "PKR 3.4 it\\CircularList.cpp",
+              "ToolTip": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\PKR 3.4 it\\PKR 3.4 it\\CircularList.cpp",
+              "RelativeToolTip": "PKR 3.4 it\\CircularList.cpp",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-15T12:00:41.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
